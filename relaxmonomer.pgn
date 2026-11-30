@@ -1,0 +1,16 @@
+package require psfgen
+
+topology topology
+
+segment SEG1 {
+    pdb output.pdb
+}
+
+coordpdb output.pdb SEG1
+
+guesscoord
+
+regenerate angles
+
+writepdb relaxafterpgn.pdb
+writepsf relaxafterpgn.psf
