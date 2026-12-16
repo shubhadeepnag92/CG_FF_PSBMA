@@ -143,7 +143,7 @@ def save_topology_format(coordinates, input_list, filename="topology.top"):
     lines = []
 
     lines.append("MASS    1    C3M     42")
-    lines.append("MASS    2    COH     30")
+    lines.append("MASS    2    COH     30.04")
     lines.append("MASS    3    C2M     28")
     lines.append("MASS    4    CHO     59")
     lines.append("MASS    5    SO3     80")

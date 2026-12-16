@@ -16,7 +16,7 @@ def mass_for_type(bead_type):
         "CCO": 44.07,
         "NC2": 30.06,
         "C3M": 42.09,
-        "COH": 31.04,
+        "COH": 30.04,
         "CHO": 59.11,
         "SO3": 80.0,
     }
