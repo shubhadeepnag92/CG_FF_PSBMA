@@ -13,9 +13,8 @@ CS CCO 6.959 3.293
 CCO NC2 44.904 2.573
 NC2 NC2 24.726 2.002
 CS C3M 13.272 2.893
-C3M COH 13.33 3.672 ! for only linear and bottlebrush
+C3M COH 13.33 3.672
 C3M NC2 20.0 2.5
-C3M COH 13.330 3.672 ! for only dendrimer
 
 ANGLES
 
