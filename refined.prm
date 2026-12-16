@@ -1,7 +1,7 @@
 # PSBMA coarse-grained force-field parameters
 # Values transcribed from the supplied tables without conversion.
 # Units and potential equations were not specified in the source.
-# ff_seta: first supplied nonbonded table
+# Refined CG nonbonded parameters.
 
 NONBONDED
 W1	0.0	-1.142500	2.1170

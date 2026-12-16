@@ -1,12 +1,11 @@
-# PSBMA coarse-grained force field
+# PSBMA Refined CG force field
 
 ## Parameters
 
 - `bonded.prm`: bonded parameters.
-- `ff_seta.prm`: nonbonded set A, including NBFIX.
-- `ff_setb.prm`: nonbonded set B, including NBFIX.
+- `refined.prm`: Refined CG nonbonded parameters, including NBFIX.
 
-Use the bonded parameters with one nonbonded set.
+Use `bonded.prm` together with `refined.prm` for the Refined CG model.
 
 ## Generate a structure
 
