@@ -3,9 +3,9 @@
 ## Parameters
 
 - `bonded.prm`: bonded parameters.
-- `refined.prm`: Refined CG nonbonded parameters, including NBFIX.
+- `refined_CG.prm`: Refined CG nonbonded parameters, including NBFIX.
 
-Use `bonded.prm` together with `refined.prm` for the Refined CG model.
+Use `bonded.prm` together with `refined_CG.prm` for the Refined CG model.
 
 ## Generate a structure
 
