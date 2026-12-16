@@ -10,7 +10,7 @@ from collections import deque
 def mass_for_type(bead_type):
 
     mass_map = {
-        "NCC2": 43.08,
+        "N3": 43.08,
         "C2M": 28.06,
         "CS": 47.0,
         "CCO": 44.07,
@@ -137,7 +137,7 @@ def generate_dendrimer_coordinates(generation):
     # BACKBONE
     # =====================================================
     backbone_types = [
-        ("C", "NCC2"),
+        ("C", "N3"),
         ("C", "C2M"),
         ("C", "C2M"),
         ("C", "COH"),
@@ -397,7 +397,7 @@ def save_topology_format(coordinates, bonds, id_to_name, filename):
             unique_types.append(bead_type)
 
     ordered_types = [
-        "NCC2",
+        "N3",
         "C2M",
 
         "CS",
